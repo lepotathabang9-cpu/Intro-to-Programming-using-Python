@@ -1,5 +1,5 @@
 # https://github.com/lepotathabang9-cpu/Intro-to-Programming-using-Python.git
-
+# converting a decimal number to binary
 import sys 
 
 n = abs(int(sys.argv[1])) # Ask user for input
